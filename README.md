@@ -8,9 +8,9 @@ A community plugin for **DeepSeek Harness (DSH)** that adds one focused action t
 
 > **Installation status:** this plugin has **not been published to npm yet**. Install it from GitHub using the steps below. The npm section is kept for a future release and this README will be updated when the package is actually published.
 
-![Archived-session menu with the red Delete archived session action](docs/screenshots/context-menu-zoom.png)
+![Archived-session menu with the red Delete archived session action](docs/screenshots/context-menu.en.png)
 
-![Permanent deletion confirmation dialog](docs/screenshots/confirm-dialog-zoom.png)
+![Permanent deletion confirmation dialog](docs/screenshots/confirm-dialog.en.png)
 
 ## Usage
 

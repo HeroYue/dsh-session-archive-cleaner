@@ -8,9 +8,9 @@
 
 > **安装状态：本插件目前尚未发布到 npm。** 请先按下面的 GitHub 方式安装。npm 一节是为了以后可能的发布保留的；真正发布后会更新本 README。
 
-![已归档会话的右键菜单，底部为红色“删除已归档会话…”](docs/screenshots/context-menu-zoom.png)
+![已归档会话的右键菜单，底部为红色“删除已归档会话…”](docs/screenshots/context-menu.zh.png)
 
-![永久删除确认对话框](docs/screenshots/confirm-dialog-zoom.png)
+![永久删除确认对话框](docs/screenshots/confirm-dialog.zh.png)
 
 ## 使用方法
 
