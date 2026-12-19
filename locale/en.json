@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete archived sessions",
+    "description": "Right-click an archived Session (or open its More menu), choose “Delete archived session…”, and confirm to permanently delete it. Archives are hidden by default; use View options (the sliders icon) at the right of the Workspace heading → Filter sessions → All conversations (show archived) or Archived only to list and find them. The built-in filter lists archives only: in DSH 0.3.0-rc.4, unarchive a Session before you can read its content. This plugin adds deletion, not another archive browser. Deletion removes the Session log, Workspace association, search index if enabled, and Session cache on this computer and cannot be undone. Files in the Workspace folder and saved image/file copies in the DSH attachment store are kept."
+  }
+}

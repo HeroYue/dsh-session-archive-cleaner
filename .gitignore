@@ -1,0 +1,19 @@
+# Dependencies and tooling
+node_modules/
+coverage/
+*.log
+*.tgz
+
+# Local environment and credentials
+.env
+.env.*
+.npmrc
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local scratch data (tests use the OS temporary directory)
+.tmp*/
