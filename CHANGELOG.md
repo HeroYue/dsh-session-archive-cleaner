@@ -10,6 +10,7 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 - Moved a numbered **Usage** section to the top of both READMEs, covering how to show archived Sessions, find the action, confirm deletion, and check the result.
 - Documented GitHub as the current installation channel and marked the npm section as planned and not yet published.
+- Replaced the GitHub owner placeholders with the published repository address and added repository metadata to `package.json`.
 
 ## [0.1.0] - 2026-12-20
 

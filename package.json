@@ -4,6 +4,14 @@
   "description": "Community plugin for DeepSeek Harness: permanently delete archived Sessions from their session context menu.",
   "license": "MIT",
   "author": "dsh-session-archive-cleaner contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HeroYue/dsh-session-archive-cleaner.git"
+  },
+  "homepage": "https://github.com/HeroYue/dsh-session-archive-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/HeroYue/dsh-session-archive-cleaner/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",

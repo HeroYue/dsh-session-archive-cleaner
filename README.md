@@ -34,16 +34,16 @@ The plugin is a standard DSH bundle with a Host entry and a browser entry.
 2. Paste this repository's GitHub address, for example:
 
    ```text
-   https://github.com/<github-user>/dsh-session-archive-cleaner
+   https://github.com/HeroYue/dsh-session-archive-cleaner
    ```
 
-   Use your actual GitHub user or organization name in place of `<github-user>`. You can copy the address from the repository's **Code** button.
+   You can also copy this address from the repository's **Code** button.
 3. Install the bundle and leave it enabled. The **Plugins** page should show a new bundle named **Session archive cleaner**.
 
 For a reproducible install pinned to a commit, use DSH's Git spec form with a full 40-character commit hash:
 
 ```text
-git+https://github.com/<github-user>/dsh-session-archive-cleaner.git#<full-commit-sha>
+git+https://github.com/HeroYue/dsh-session-archive-cleaner.git#<full-commit-sha>
 ```
 
 There are no settings to configure and no credentials to enter. On a DSH version that predates built-in Git installation or when the repository is unreachable, use **From a local checkout** below.

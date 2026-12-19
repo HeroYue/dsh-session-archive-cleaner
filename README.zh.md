@@ -34,16 +34,16 @@
 2. 填入本仓库的 GitHub 地址，例如：
 
    ```text
-   https://github.com/<github-user>/dsh-session-archive-cleaner
+   https://github.com/HeroYue/dsh-session-archive-cleaner
    ```
 
-   把 `<github-user>` 换成你的 GitHub 用户名或组织名。也可以从 GitHub 仓库的 **Code** 按钮复制地址。
+   也可以从 GitHub 仓库的 **Code** 按钮复制该地址。
 3. 安装 bundle 并保持启用。**插件** 页面应出现名为 **归档会话清理 / Session archive cleaner** 的新 bundle。
 
 如需固定到某次提交的可复现安装，可使用 DSH 的 Git 规格，并写完整的 40 位提交哈希：
 
 ```text
-git+https://github.com/<github-user>/dsh-session-archive-cleaner.git#<full-commit-sha>
+git+https://github.com/HeroYue/dsh-session-archive-cleaner.git#<full-commit-sha>
 ```
 
 没有配置项，也不需要填写凭据。如果所用的 DSH 版本尚不支持内置的 Git 安装，或仓库暂时无法访问，可使用下面的“从本地源码安装”。
